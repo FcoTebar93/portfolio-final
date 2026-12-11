@@ -129,11 +129,12 @@ Perfil **fullstack** con foco en backend, cloud y automatización. Resumen de lo
 
 | Rol | Empresa | Periodo | Logros destacados |
 |-----|---------|---------|--------------------|
+| **Desarrollador Freelance** | Por cuenta propia | Feb 2026 – Presente | Desarrollo de soluciones de software (apps web, automatización con IA, integraciones y producto digital). **Desarrollé** el portal de gestión de Terrànima (cooperativa de acompañamiento animal): frontend, backend, modelos de datos y arquitectura. **Diseñé** automatizaciones multicanal para pymes y empresas pequeñas. **Desarrollé** un sistema de recomendación de productos basado en IA para sugerencias personalizadas. |
 | **Desarrollador de software** | Aunoa · Valencia | Mar 2024 – Ene 2026 | Mantenimiento y extensión de una plataforma de comunicación a gran escala (Angular, Node.js, Docker, K8s, GCP, Jenkins, SQL, Redis, RabbitMQ, ClickHouse, Vault, LLMs). **Lideré** la renovación del flujo de creación y envío masivo de plantillas de WhatsApp (UX + backend). **Contribuí** al centro de contacto VoIP con voicebot (OpenAI Whisper) y transferencia a agentes. |
 | **Desarrollador de Chatbots** | Aunoa · Valencia | Nov 2023 – Mar 2024 | Diseño, construcción y mantenimiento de chatbots con flujos de trabajo, APIs SOAP/REST, NLP y SQLite. **Lideré** la ingeniería de prompts y el ajuste de IA conversacional; informes de rendimiento y soporte al cliente. |
 | **Desarrollador Backend** | Mimacom · Valencia | Mar 2023 – May 2023 | Lógica de negocio de extremo a extremo para una plataforma de cadena de suministro de reciclaje. **Alineación** de equipos frontend, backend, negocio y soporte para entregar el producto a tiempo. |
 
-*Detalle completo y tech stack por rol en la sección [Experiencia](https://portfolio-final-one-iota.vercel.app/#experience) del portfolio.*
+*Detalle completo por rol en [Experiencia](https://portfolio-final-one-iota.vercel.app/#experience); el trabajo freelance presentable también en [Freelance](https://portfolio-final-one-iota.vercel.app/#freelance).*
 
 ---
 
@@ -261,11 +262,12 @@ vercel
 
 | Role | Company | Period | Highlights |
 |------|---------|--------|------------|
+| **Freelance Developer** | Self-employed | Feb 2026 – Present | Software solutions (web apps, AI automation, integrations, and digital product work). **Built** the Terrànima management portal (animal-care cooperative): frontend, backend, data models, and architecture. **Designed** multichannel automations for SMEs and small businesses. **Built** an AI-powered product recommendation system for personalized suggestions. |
 | **Software Developer** | Aunoa · Valencia | Mar 2024 – Jan 2026 | Maintenance and extension of a large-scale communication platform (Angular, Node.js, Docker, K8s, GCP, Jenkins, SQL, Redis, RabbitMQ, ClickHouse, Vault, LLMs). **Led** the renewal of the bulk WhatsApp template creation and sending flow (UX + backend). **Contributed** to the VoIP contact center with voicebot (OpenAI Whisper) and agent transfer. |
 | **Chatbot Developer** | Aunoa · Valencia | Nov 2023 – Mar 2024 | Design, build, and maintenance of chatbots with workflows, SOAP/REST APIs, NLP, and SQLite. **Led** prompt engineering and conversational AI tuning; performance reports and customer support. |
 | **Backend Developer** | Mimacom · Valencia | Mar 2023 – May 2023 | End-to-end business logic for a recycling supply chain platform. **Aligned** frontend, backend, business, and support teams to deliver on time. |
 
-Full detail and tech stack per role in the [Experience](https://portfolio-final-one-iota.vercel.app/#experience) section of the portfolio.
+Full detail per role in [Experience](https://portfolio-final-one-iota.vercel.app/#experience); presentable freelance work also in [Freelance](https://portfolio-final-one-iota.vercel.app/#freelance).
 
 ---
 

@@ -57,7 +57,7 @@
         "backendDev1": "Implemented business logic using Java, Spring Boot and Flowable.",
         "backendDev2": "Proactively aligned frontend, backend, business and support teams, establishing communication bridges that enabled on‑time delivery.",
         "freelance1": "Built and maintained a management platform for an animal-services cooperative, implementing secure backend services, database design, and user-facing features.",
-        "_freelance2": "Designed AI-powered automation workflows and intelligent agents to streamline customer communication and operational processes.",
+        "freelance2": "Designed multichannel automations for SMEs and small businesses.",
         "freelance3": "Developed recommendation systems leveraging LLMs and external data sources to generate contextual product suggestions and personalized user experiences."
       }
     },
