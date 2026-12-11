@@ -122,32 +122,35 @@
         "terranima": {
           "name": "Terrànima",
           "role": "Portal de usuarios",
-          "description": "Portal privado para profesionales del mundo animal y sus clientes.",
-          "overview": "Área privada de un servicio de acompañamiento a familias con animales. Las familias gestionan animales, citas, documentos y charlas con su equipo, y los profesionales (educadores / nutricionistas) llevan casos asignados, agenda, docs y chats — incluido chat interno de equipo.",
+          "description": "Portal privado de un servicio de acompañamiento animal: familias y su equipo profesional.",
+          "overview": "Área privada de un servicio de acompañamiento a familias con animales. Las familias gestionan animales, citas, documentos y charlas con su equipo asignado. Los profesionales — educadores, nutricionistas y psicólogos — llevan casos, agenda, docs y chats (incluido un canal interno de equipo). El plan de acompañamiento cubre educación, nutrición y terapia grupal online (Dog Café); la psicología individual y los grupos de desarrollo tienen reglas propias.",
           "familyTitle": "Familia",
           "proTitle": "Profesional",
           "family": {
-            "home": "Inicio — saludo, animal activo, próxima cita, bonos y accesos rápidos",
+            "home": "Inicio — saludo, animal activo, próxima cita (incl. Dog Café), plan/bonos y accesos rápidos",
             "animals": "Mis animales — fichas (especie, raza, peso, notas); el tutor edita peso y notas",
-            "appointments": "Citas — próximas / nueva; flujo de estados; consumo de bono",
+            "appointments": "Citas — próximas / historial / nueva solicitud; Dog Café solo lectura; reglas de bono según tipo",
             "docs": "Documentos — expediente con búsqueda, filtros y subida",
-            "chats": "Chats — conversaciones con profesionales + urgencias"
+            "chats": "Chats — conversaciones con el equipo + urgencias (aviso por email a un profesional)"
           },
           "pro": {
-            "cases": "Casos — familias asignadas, fichas, alta/edición de animales",
-            "appointments": "Citas — pendientes / agenda / nueva; confirmar o rechazar",
+            "cases": "Casos — familias asignadas, fichas, alta/edición de animales; educadores asignan grupos Dog Café",
+            "appointments": "Citas — pendientes / agenda / nueva; confirmar, rechazar, reprogramar; psicólogos programan sesiones Dog Café",
             "docs": "Documentos — de las familias asignadas",
             "chats": "Chats — con familias + chat interno del equipo"
           },
           "features": {
-            "roles": "Roles duales familia / educador / nutricionista, con permisos propios",
-            "assignment": "Asignación 1:1 — cada familia tiene un educador y un nutricionista",
+            "roles": "Roles: familia / educador / nutricionista / psicólogo, cada uno con permisos propios",
+            "assignment": "Asignación de equipo — cada familia tiene un educador, un nutricionista y un psicólogo",
             "animals": "Fichas de animales con foto y notas compartidas",
             "agenda": "Agenda de citas con estados: pendiente → confirmada / rechazada / cancelada / completada",
-            "credits": "Bonos de sesiones — pack (p. ej. 8); se consume al citar y se devuelve al cancelar/rechazar",
+            "plan": "Plan de acompañamiento — pack de educación, sesiones de nutrición y 12 plazas Dog Café (terapia grupal) en 12 meses",
+            "credits": "Bonos de sesiones — se consumen al citar educación/nutrición/grupos de desarrollo; se restauran al cancelar/rechazar; la psicología individual no consume el plan",
+            "dogCafe": "Dog Café — terapia grupal online mensual por grupo (A–J, máx. 15 familias); la agenda el psicólogo; las familias no pueden solicitarla ni cambiarla; recordatorio por email 3 días antes",
+            "developmentGroups": "Grupos de desarrollo — paseos presenciales con educadores, aparte del Dog Café, facturados con su propio pack de bonos",
             "docs": "Documentos privados con categorías",
             "chats": "Chats familia↔profesional + interno de equipo, con no leídos",
-            "emergencies": "Urgencias — aviso urgente desde la familia por email o WhatsApp"
+            "emergencies": "Urgencias — avisos urgentes de la familia por email al profesional elegido"
           },
           "media": {
             "desktop": "Vista de escritorio del portal Terrànima",

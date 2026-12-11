@@ -122,32 +122,35 @@
         "terranima": {
           "name": "Terrànima",
           "role": "User portal",
-          "description": "Private portal for animal-care professionals and their clients.",
-          "overview": "A private area for a family animal-care service. Families manage pets, appointments, documents and conversations with their team, and professionals (educators / nutritionists) handle assigned cases, schedule, docs and chats — including an internal team chat.",
+          "description": "Private portal for an animal-care accompaniment service: families and their professional team.",
+          "overview": "A private area for a family animal-care service. Families manage pets, appointments, documents and conversations with their assigned team. Professionals — educators, nutritionists and psychologists — handle cases, schedule, docs and chats (including an internal team channel). The accompaniment plan covers education, nutrition and online group therapy (Dog Café); individual psychology and development-group sessions have their own rules.",
           "familyTitle": "Family",
           "proTitle": "Professional",
           "family": {
-            "home": "Home — greeting, active pet, next appointment, credits and shortcuts",
+            "home": "Home — greeting, active pet, next appointment (incl. Dog Café), plan/credits and shortcuts",
             "animals": "My pets — profiles (species, breed, weight, notes); tutor edits weight and notes",
-            "appointments": "Appointments — upcoming / new; status flow; credit consumption",
+            "appointments": "Appointments — upcoming / history / new request; Dog Café read-only; credit rules by type",
             "docs": "Documents — file cabinet with search, filters and upload",
-            "chats": "Chats — conversations with professionals + emergencies"
+            "chats": "Chats — conversations with the team + emergencies (email alert to a professional)"
           },
           "pro": {
-            "cases": "Cases — assigned families, profiles, create/edit pets",
-            "appointments": "Appointments — pending / schedule / new; confirm or reject",
+            "cases": "Cases — assigned families, profiles, create/edit pets; educators assign Dog Café groups",
+            "appointments": "Appointments — pending / schedule / new; confirm, reject, reschedule; psychologists programme Dog Café sessions",
             "docs": "Documents — for assigned families",
             "chats": "Chats — with families + internal team chat"
           },
           "features": {
-            "roles": "Dual roles family / educator / nutritionist, with their own permissions",
-            "assignment": "1:1 assignment — each family has one educator and one nutritionist",
+            "roles": "Roles: family / educator / nutritionist / psychologist, each with their own permissions",
+            "assignment": "Team assignment — each family has one educator, one nutritionist and one psychologist",
             "animals": "Pet profiles with photo and shared notes",
             "agenda": "Appointment schedule with states: pending → confirmed / rejected / cancelled / completed",
-            "credits": "Session credits — packs (e.g. 8); consumed when booking, restored on cancel/reject",
+            "plan": "Accompaniment plan — education pack, nutrition sessions and 12 Dog Café (group therapy) slots over 12 months",
+            "credits": "Session credits — consumed when booking education/nutrition/development groups; restored on cancel/reject; psychology individual does not consume the plan",
+            "dogCafe": "Dog Café — monthly online group therapy by group (A–J, max 15 families); scheduled by the psychologist; families cannot request or change it; email reminder 3 days ahead",
+            "developmentGroups": "Development groups — in-person walks with educators, separate from Dog Café, billed on their own credit pack",
             "docs": "Private documents with categories",
             "chats": "Family↔professional chats + internal team chat, with unread counts",
-            "emergencies": "Emergencies — urgent alerts from the family by email or WhatsApp"
+            "emergencies": "Emergencies — urgent alerts from the family by email to the chosen professional"
           },
           "media": {
             "desktop": "Terrànima portal desktop view",
